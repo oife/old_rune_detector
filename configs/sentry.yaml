@@ -1,0 +1,7 @@
+model: "../assets/buff_v2.onnx"
+#model: "../assets/buff_pose_blender.onnx"
+R_gimbal2imubody: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+R_camera2gimbal: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+t_camera2gimbal: [0, 0, 0]
+camera_matrix: [640.0, 0.0, 320.0, 0.0, 640.0, 320.0, 0.0, 0.0, 1.0]
+distort_coeffs: [0.0, 0.0, 0.0, 0.0, 0.0]

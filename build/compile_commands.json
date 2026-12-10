@@ -1,0 +1,117 @@
+[
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/yolo11_buff_test.dir/main.cpp.o -c /home/oife/PORJECTs/rune_detector/main.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/main.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/yolo11_buff_test.dir/tasks/auto_buff/yolo11_buff.cpp.o -c /home/oife/PORJECTs/rune_detector/tasks/auto_buff/yolo11_buff.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tasks/auto_buff/yolo11_buff.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/yolo11_buff_test.dir/tasks/auto_buff/buff_detector.cpp.o -c /home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_detector.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_detector.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/yolo11_buff_test.dir/tasks/auto_buff/buff_type.cpp.o -c /home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_type.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_type.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/yolo11_buff_test.dir/tools/logger/logger.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/logger/logger.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/logger/logger.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/yolo11_buff_test.dir/tools/img_tools/img_tools.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/img_tools/img_tools.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/img_tools/img_tools.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/buff_test.cpp.o -c /home/oife/PORJECTs/rune_detector/buff_test.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/buff_test.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/crc/crc.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/crc/crc.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/crc/crc.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/exiter/exiter.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/exiter/exiter.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/exiter/exiter.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/extended_kalman_filter/extended_kalman_filter.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/extended_kalman_filter/extended_kalman_filter.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/extended_kalman_filter/extended_kalman_filter.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/img_tools/img_tools.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/img_tools/img_tools.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/img_tools/img_tools.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/logger/logger.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/logger/logger.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/logger/logger.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/math_tools/math_tools.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/math_tools/math_tools.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/math_tools/math_tools.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/pid/pid.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/pid/pid.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/pid/pid.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/plotter/plotter.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/plotter/plotter.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/plotter/plotter.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/ransac_sine_fitter/ransac_sine_fitter.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/ransac_sine_fitter/ransac_sine_fitter.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/ransac_sine_fitter/ransac_sine_fitter.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/recorder/recorder.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/recorder/recorder.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/recorder/recorder.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tools/trajectory/trajectory.cpp.o -c /home/oife/PORJECTs/rune_detector/tools/trajectory/trajectory.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tools/trajectory/trajectory.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tasks/auto_buff/buff_detector.cpp.o -c /home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_detector.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_detector.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tasks/auto_buff/buff_solver.cpp.o -c /home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_solver.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_solver.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tasks/auto_buff/buff_target.cpp.o -c /home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_target.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_target.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tasks/auto_buff/buff_type.cpp.o -c /home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_type.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tasks/auto_buff/buff_type.cpp"
+},
+{
+  "directory": "/home/oife/PORJECTs/rune_detector/build",
+  "command": "/usr/bin/g++ -DFMT_LOCALE -DFMT_SHARED -I/home/oife/PORJECTs/rune_detector -I/home/oife/AI/onnx_runtime/onnxruntime-linux-x64-1.23.2/include -I/opt/MVS/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -o CMakeFiles/buff_test.dir/tasks/auto_buff/yolo11_buff.cpp.o -c /home/oife/PORJECTs/rune_detector/tasks/auto_buff/yolo11_buff.cpp",
+  "file": "/home/oife/PORJECTs/rune_detector/tasks/auto_buff/yolo11_buff.cpp"
+}
+]

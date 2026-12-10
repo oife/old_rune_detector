@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/buff_test.dir/buff_test.cpp.o"
+  "CMakeFiles/buff_test.dir/buff_test.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/buff_detector.cpp.o"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/buff_detector.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/buff_solver.cpp.o"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/buff_solver.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/buff_target.cpp.o"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/buff_target.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/buff_type.cpp.o"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/buff_type.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/yolo11_buff.cpp.o"
+  "CMakeFiles/buff_test.dir/tasks/auto_buff/yolo11_buff.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/crc/crc.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/crc/crc.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/exiter/exiter.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/exiter/exiter.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/extended_kalman_filter/extended_kalman_filter.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/extended_kalman_filter/extended_kalman_filter.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/img_tools/img_tools.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/img_tools/img_tools.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/logger/logger.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/logger/logger.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/math_tools/math_tools.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/math_tools/math_tools.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/pid/pid.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/pid/pid.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/plotter/plotter.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/plotter/plotter.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/ransac_sine_fitter/ransac_sine_fitter.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/ransac_sine_fitter/ransac_sine_fitter.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/recorder/recorder.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/recorder/recorder.cpp.o.d"
+  "CMakeFiles/buff_test.dir/tools/trajectory/trajectory.cpp.o"
+  "CMakeFiles/buff_test.dir/tools/trajectory/trajectory.cpp.o.d"
+  "buff_test"
+  "buff_test.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/buff_test.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

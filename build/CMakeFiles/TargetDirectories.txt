@@ -1,0 +1,4 @@
+/home/oife/PORJECTs/rune_detector/build/CMakeFiles/yolo11_buff_test.dir
+/home/oife/PORJECTs/rune_detector/build/CMakeFiles/buff_test.dir
+/home/oife/PORJECTs/rune_detector/build/CMakeFiles/edit_cache.dir
+/home/oife/PORJECTs/rune_detector/build/CMakeFiles/rebuild_cache.dir
